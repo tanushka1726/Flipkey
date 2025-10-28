@@ -1,15 +1,12 @@
-
 {
-  "engines":{
-    "node":"20.16.0"
+  "engines": {
+    "node": "20.16.0"
   },
-  
   "name": "major-project",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node init && node app.js"
   },
   "keywords": [],
   "author": "",
